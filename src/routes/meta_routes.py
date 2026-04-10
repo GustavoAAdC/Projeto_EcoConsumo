@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from database import get_db
-from models.meta import Meta
-from schemas import MetaCriar, MetaAtualizar, MetaResposta
-from utils.auth import get_usuario_logado
+from Projeto_EcoConsumo.src.database import get_db
+from Projeto_EcoConsumo.src.models.meta import Meta
+from Projeto_EcoConsumo.src.schemes.schemas import MetaCriar, MetaAtualizar, MetaResposta
+from Projeto_EcoConsumo.src.config.auth import get_usuario_logado
 from typing import List
 
 router = APIRouter(prefix='/api/metas', tags=['Metas'])

@@ -1,11 +1,11 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from sqlalchemy import func
-from database import get_db
-from models.dica_sustentavel import DicaSustentavel
-from models.consumo import Consumo
-from schemas import DicaCriar, DicaResposta
-from utils.auth import get_usuario_logado
+from Projeto_EcoConsumo.src.database import get_db
+from Projeto_EcoConsumo.src.models.dica_sustentavel import DicaSustentavel
+from Projeto_EcoConsumo.src.models.consumo import Consumo
+from Projeto_EcoConsumo.src.schemes.schemas import DicaCriar, DicaResposta
+from Projeto_EcoConsumo.src.config.auth import get_usuario_logado
 from datetime import date
 from typing import List
 

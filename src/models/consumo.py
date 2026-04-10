@@ -2,7 +2,7 @@
 
 from sqlalchemy import Column, Integer, String, Numeric, Date, Boolean, ForeignKey
 from sqlalchemy.orm import relationship
-from database import Base
+from Projeto_EcoConsumo.src.database import Base
 
 
 class Consumo(Base):

@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
-from database import get_db
-from models.usuario import Usuario
-from schemas import UsuarioCadastro, UsuarioLogin, UsuarioResposta, TokenResposta
-from utils.auth import gerar_token, get_usuario_logado
+from Projeto_EcoConsumo.src.database import get_db
+from Projeto_EcoConsumo.src.models.usuario import Usuario
+from Projeto_EcoConsumo.src.schemes.schemas import UsuarioCadastro, UsuarioLogin, UsuarioResposta, TokenResposta
+from Projeto_EcoConsumo.src.config.auth import gerar_token, get_usuario_logado
 
 router = APIRouter(prefix='/api/usuarios', tags=['Usuários'])
 

@@ -1,16 +1,17 @@
 # main.py — Arquivo principal da API EcoConsumo (FastAPI)
 # Para rodar: uvicorn main:app --reload
 
+from Projeto_EcoConsumo.src.routes import consumo_routes, dica_routes, meta_routes
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from database import engine, Base
-from routes import usuario_routes, consumo_routes, meta_routes, dica_routes
+from Projeto_EcoConsumo.src.database import engine, Base
+from Projeto_EcoConsumo.src.routes import usuario_routes
 
 # Importa todos os models para que o Base os reconheça ao criar as tabelas
-import models.usuario
-import models.consumo
-import models.meta
-import models.dica_sustentavel
+import Projeto_EcoConsumo.src.models.usuario
+import Projeto_EcoConsumo.src.models.consumo
+import Projeto_EcoConsumo.src.models.meta
+import Projeto_EcoConsumo.src.models.dica_sustentavel
 
 # Cria a aplicação FastAPI com título e descrição que aparecem na documentação
 app = FastAPI(

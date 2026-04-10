@@ -2,7 +2,7 @@
 
 from sqlalchemy import Column, Integer, String, DateTime
 from sqlalchemy.orm import relationship
-from database import Base
+from Projeto_EcoConsumo.src.database import Base
 from datetime import datetime
 import bcrypt
 

@@ -1,7 +1,7 @@
 # Dicas globais de sustentabilidade separadas por tipo de consumo.
 
 from sqlalchemy import Column, Integer, String, Text
-from database import Base
+from Projeto_EcoConsumo.src.database import Base
 
 
 class DicaSustentavel(Base):
